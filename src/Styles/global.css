@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "tailwindcss/preflight";
+@tailwind utilities;
+/* 
+input:focus {
+    outline: none !important;
+} */
+theme: {
+  extend: {
+    colors: {
+      customStart: '#001E96',
+      customMiddle: '#005CD9',
+      customEnd: '#008CE3',
+    },
+    backgroundImage: {
+      'custom-gradient': 'linear-gradient(to right, #001E96, #005CD9, #008CE3)',
+    }
+  }
+}
+
+body {
+    font-family: "Inter", sans-serif !important;
+}
+
+* {
+    box-sizing: border-box;
+    letter-spacing: 0 !important;
+    word-spacing: 0 !important;
+    font-family: "Inter", sans-serif;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("/fonts/Inter/Inter-Medium.otf") format("opentype");
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("/fonts/Inter/Inter-SemiBold.otf") format("opentype");
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("/fonts/Inter/Inter-Bold.otf") format("opentype");
+    font-weight: 700;
+    font-style: normal;
+}
+
+.truncate-text {
+    width: 150px; /* Adjust width as needed */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: #800800;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #800800;  /* This is a shade of blue */
+    border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #800800;  /* Darker shade of blue for hover effect */
+}
